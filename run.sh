@@ -1,0 +1,1 @@
+cd /Users/yuszhou/workspace/desktopActive && bash AutoClicker.app/Contents/MacOS/AutoClicker
